@@ -183,3 +183,8 @@ zaysauro
 ## Auditoria de forks e mapa de reaproveitamento
 
 A identificação completa dos forks oficiais e a avaliação dos projetos com maior potencial de reaproveitamento estão em [REUSE-MAP-2026-11-28.md](REUSE-MAP-2026-11-28.md). O relatório confirma 5 forks oficiais entre os 96 repositórios acessíveis e documenta as oportunidades em oquesera, local_data_lake, open-capcutter, Vozual, AudioBridge e freshair.
+
+
+## Análise técnica do Oquesera
+
+A análise de MCP, autorização multi-tenant, aprovações, RAG, memória, automações e Mastra — com plano de adoção para Sofia e OpenBot — está em [OQUESERA-ADOPTION-REVIEW-2026-11-28.md](OQUESERA-ADOPTION-REVIEW-2026-11-28.md). Decisão: aproveitar padrões e componentes isolados; não duplicar o servidor MCP nem importar o monólito.
