@@ -178,3 +178,8 @@ zaysauro
 - GitHub REST API: [Get a repository](https://docs.github.com/en/rest/repos/repos#get-a-repository) — os campos parent e source são fornecidos quando fork=true.
 - Repositórios e arquivos foram consultados diretamente na conta zaysauro em 2026-11-28.
 - As decisões refletem READMEs, manifests e árvores de arquivos efetivamente lidos; itens não inspecionados estão marcados como triagem pendente.
+
+
+## Auditoria de forks e mapa de reaproveitamento
+
+A identificação completa dos forks oficiais e a avaliação dos projetos com maior potencial de reaproveitamento estão em [REUSE-MAP-2026-11-28.md](REUSE-MAP-2026-11-28.md). O relatório confirma 5 forks oficiais entre os 96 repositórios acessíveis e documenta as oportunidades em oquesera, local_data_lake, open-capcutter, Vozual, AudioBridge e freshair.
